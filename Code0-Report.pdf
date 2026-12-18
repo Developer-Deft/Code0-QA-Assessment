@@ -1,0 +1,418 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-01_VSCode_Environment.png)
+>> /Border [ 0 0 0 ] /Rect [ 40 511 67.79 525 ] /Subtype /Link /Type /Annot
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-02_Code0_Installation.png)
+>> /Border [ 0 0 0 ] /Rect [ 117 511 144.79 525 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-04_Code0_Chat_Interface.png)
+>> /Border [ 0 0 0 ] /Rect [ 194 511 221.79 525 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-03_Flask_Repository_Setup.png)
+>> /Border [ 0 0 0 ] /Rect [ 40 414 67.79 428 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-17A_Git_Tree.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 117 414 152.01 428 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-18D_History.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 194 414 229.01 428 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/pallets/flask/tree/49943b5a94413a530761350f04e896f76e8d620e)
+>> /Border [ 0 0 0 ] /Rect [ 40 384 182.82 398 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment)
+>> /Border [ 0 0 0 ] /Rect [ 255 384 410.05 398 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R ] /Contents 48 0 R /MediaBox [ 0 0 595 842 ] /Parent 47 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-17A_Git_Tree.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 40 526 75.01 540 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-17C_Clear_Search.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 117 526 152.01 540 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-18A_Refresh.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 40 429 75.01 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-18B_Parent.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 117 429 152.01 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-18C_Reselected.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 194 429 229.01 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-18D_History.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 271 429 306.01 443 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/TC-18.md)
+>> /Border [ 0 0 0 ] /Rect [ 40 399 304.5 413 ] /Subtype /Link /Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/Annots [ 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R ] /Contents 49 0 R /MediaBox [ 0 0 595 842 ] /Parent 47 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-06A_Repository_Understanding.png)
+>> /Border [ 0 0 0 ] /Rect [ 40 591 75.01 605 ] /Subtype /Link /Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-06D_Repository_Understanding.png)
+>> /Border [ 0 0 0 ] /Rect [ 117 591 152.01 605 ] /Subtype /Link /Type /Annot
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-07_Sansio_File_Path_Verification.png)
+>> /Border [ 0 0 0 ] /Rect [ 194 591 221.79 605 ] /Subtype /Link /Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-08A_Reproduction_Attempt_2.png)
+>> /Border [ 0 0 0 ] /Rect [ 271 591 306.01 605 ] /Subtype /Link /Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-09C_Reproduction_Attempt_3.png)
+>> /Border [ 0 0 0 ] /Rect [ 348 591 383.01 605 ] /Subtype /Link /Type /Annot
+>>
+endobj
+26 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-10A_Followup_Prompt.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 40 479 75.01 493 ] /Subtype /Link /Type /Annot
+>>
+endobj
+27 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-10E_Type_Checking.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 117 479 151.46 493 ] /Subtype /Link /Type /Annot
+>>
+endobj
+28 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-10G_Class_Claim.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 194 479 229.57 493 ] /Subtype /Link /Type /Annot
+>>
+endobj
+29 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-11B_Source_Blueprint.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 271 479 306.01 493 ] /Subtype /Link /Type /Annot
+>>
+endobj
+30 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-11C_Sansio_App.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 348 479 383.01 493 ] /Subtype /Link /Type /Annot
+>>
+endobj
+31 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-11D_Flask_Class.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 425 479 460.01 493 ] /Subtype /Link /Type /Annot
+>>
+endobj
+32 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-12A_Create_App_Prompt.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 40 382 75.01 396 ] /Subtype /Link /Type /Annot
+>>
+endobj
+33 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-12C_Create_App_Response.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 117 382 152.01 396 ] /Subtype /Link /Type /Annot
+>>
+endobj
+34 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-13A_Factory_Order.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 194 382 229.01 396 ] /Subtype /Link /Type /Annot
+>>
+endobj
+35 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-13B_Database_Hooks.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 271 382 306.01 396 ] /Subtype /Link /Type /Annot
+>>
+endobj
+36 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-13E_Auth_Line_16_Zoom.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 348 382 382.46 396 ] /Subtype /Link /Type /Annot
+>>
+endobj
+37 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-14A_Line_Prompt.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 40 285 75.01 299 ] /Subtype /Link /Type /Annot
+>>
+endobj
+38 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-14C_Line_Accuracy_Zoom.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 117 285 152.01 299 ] /Subtype /Link /Type /Annot
+>>
+endobj
+39 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-15A_Repeat_Prompt.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 194 285 229.01 299 ] /Subtype /Link /Type /Annot
+>>
+endobj
+40 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-15C_Repeat_Zoom.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 271 285 306.01 299 ] /Subtype /Link /Type /Annot
+>>
+endobj
+41 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-16A_Missing_File_Prompt.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 40 188 75.01 202 ] /Subtype /Link /Type /Annot
+>>
+endobj
+42 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-16B_Search_And_Response.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 117 188 152.01 202 ] /Subtype /Link /Type /Annot
+>>
+endobj
+43 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Developer-Deft/Code0-QA-Assessment/blob/main/Evidence/SS-16C_Missing_File_Zoom.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 194 188 229.01 202 ] /Subtype /Link /Type /Annot
+>>
+endobj
+44 0 obj
+<<
+/Annots [ 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 
+  31 0 R 32 0 R 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 
+  41 0 R 42 0 R 43 0 R ] /Contents 50 0 R /MediaBox [ 0 0 595 842 ] /Parent 47 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+45 0 obj
+<<
+/PageMode /UseNone /Pages 47 0 R /Type /Catalog
+>>
+endobj
+46 0 obj
+<<
+/Author (Archana Kumari) /CreationDate (D:20261218133737+05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261218133737+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Code0 | QA assessment) /Trapped /False
+>>
+endobj
+47 0 obj
+<<
+/Count 3 /Kids [ 12 0 R 20 0 R 44 0 R ] /Type /Pages
+>>
+endobj
+48 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1891
+>>
+stream
+Gatm;9lo&I&A@sBlnQW#N;+\r8&^c7:L(N>e7PSA$UfS%C(a>D;R6=Nhh%([:Qm[mVEJEl+L1feZ1%'(U^;K;s#7-<5-F.f77^iTl]T+188*EGbOnF\R:Sr0;@rCh6:$i)E>k%sSnMr2`@7YTPetP$XJGFC8WZ\m$O'\J0am0n8]D^^NsP3#+&VJ-X'lMcR8AW>f/:7P\@]>b>gV0smI05V59Kg\ea:?PbMmD2lfDkUbF?\US)s4$Y&;h6]:6::reo@rfI.r[ml-k9b!+k-GC@c6WV:[M$999gS91p"\f'.i:llfgG_XOXQDEKc`\ZYQYRLSFT9a,^=+antN.,'6<m+p%1V-[n?,'L1d)YJ,Zd6hd!M3\b:#^GOm.RB`.Dqml9,n>p-<$on9iM%hU=DgH-=Jm'iqT`.`+P$Iam;$FOQJ`_8W\?ZN+h@K=P3OXBL/9F>$*YtfVS#F`?9L\"$N!]X>eR*1l8(oRFqOiPTki';s:p5_rUa*ArfHJGgk+`6p!i7f^pg`Be#B#Phlo;s)0[1d+aV6mh`r"SIQ"01p&C/\X-:%^Pb^o#:bt'H"3q=NW^D-fsFf'Jj`T>dU$DEmoI"(99mqgFN`okPT.e-X!`M$k$UZtSV/&.C%Bik0oDZE!I_=E'KB:l\>rFHNAB585sc)3e,k/$8o,spcq6H1O3A\N+10H?cW_n<8VLu6WZ7ej8hG=j(_qDIj]lI(BL%!(Uj4XW(>"@7d\U\lD5H<sNH1$$OoM^QFFrrNh:O(X<*JPSK/$"OSTjRhHEXEtSj7\k%d1PF1Cn2,gL!e.k2>HCRa@p3<C'J=NP^5F=Euf'#Zk._Ts&BRf!Y\OokiV/r[FtC`>)[L05:#G(KPC^K!*)4]cS!T[')E,5KGunU&_A%Zj'm'O,_Z7QePig".?G_eJ8(K"L!=s?nNP_'3:)Vm_.FJI:l_IeOA40KST_q?f-m$4mDP(g>/o0Z6M=BL0,RLR1?7-pT'h3;kHsmj`:Y1+9Co;<7Wp+j([Fkeu6Y0gFMc_%9-6l+V-7].e'r@\pP3;kImTj5A5,b_&+1IAL>4lC3;QD?Yp@Z^9AHfhVpYC@5/X`k"4,Ak0epCm#4jo.:\rV1@8A?Z?GW46HST@1h>W1PeOPMd6mR_+ah>pq16sfk49kTU`I&c.;IR?Z+Ka$D<$OV0^cXF'eJ.=^lu;6hX1Z>/C4@u0?6T94U?fq+i.Fa.BTQ]JE0f/Fst-YZl*u$\lK9sD(W)DI<HN@>spks=e$]2;1Zbn`_0>)h0NRbc9Z?U6R+6TRtdoG[tptumk7W@r<0F&F%Le$6:\?;82Ub7P&U,"c1*3@)d!M]Mbtl]1msnq&U'[e(0U$QSp*eJl1??2>+<]:qh[":s3&et#l[$.?Rm@@:R+`<^]Zpi+"PI@<AQ*Tj(SEC-O4-'2TA!K0JPFIWte=K!eFh;F;R1>:ri_[L-<)f'NZ:[4q&#EU(]C_<9'\DULN.!3Zf)X0Af;0Cuada8_=?mcM&l34j1bZl3A>AOn#cD0+$oW%!`ds><;_%3Q;3hm`i6jNojW)G;qd#pKa@EqJS)0=+$l,9K3Y6>u6@qq3YYS6,j:5*&8JJZ_1J^N![iP%]D&eKZ+2P#1BFiQ:D,8G;BrD2+<ubQJ_,f##\`9:)S1FNma`<2fWPKEPG>OoV7-TJ*W\2*8ERQh4TloV8AFHq[2?<X27ZPrB/+Z*jN`lFgmnL^*F\XpelT;h+6_Y<hJrI#D6Sl<MKa0G/_DTI.W,RerQ-]qC<GM_b8kGC?b2L!SnUJiVJZT:`k,/4gqAN!g7'Eq5=s>1e@n5NGmYTq,MdeqDSS3J>7Ns;RPFXHA9i0@DGIi7f;qa_8+Dn/1chD=oS@R1a_]GlZ.F7WZ+u#SbrSged3H~>endstream
+endobj
+49 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1894
+>>
+stream
+Gatm<?$"^Z'Re<2\<"7mi:u'hOV3i%C^XNf[a2gV5o\Qf/-DT\IZGb<OD2>]R5gVn_j5G[c9:n-O'MU0ju'?!5%\nXkE4q+<g"7[+_@9ZQ<cLgP(nNXNi1c$Er=DtU4CtB<J*f*+JNNhOln(@E[j:Y3Dlk"+XcY!9YGH4VYU='_oGqj_s]28Wn0<G\s-Z<<mtu2bD5ul#u*W9*cFXMh3cgEi\(*h=jAFbXYQ?imiU\ufodE=fk`\KS[*_nqk,l:,kukskssH>i;V)8&kBt(^$$k[3Cb?+bLQ;q5F7lOd0'd4r?R?7?]?G\GHpo%j(dY$(Qi7WOdBC%?[S9dl#*c%jm:02EVh`?*Z"@*qk%N1&!*>9/q!1Br,\%N%E:T;h0YR0g.bc-UJ,VON2`[&MY)[]<`b:tH<q5ZS9W2oH[p$Cne.3X@hY*mUd#:2:J=`O2W(fpd@^<)[Go'6W@YPPInb_J`KdHKdp:`ti3ti3opWAN]70[9M>e$P,/hk*j;TVcATE6[iH#;mZZZ20BObRFDnY-FcT>H00'aE`BmI`eUIagbK'DTtW&Sq*A!OX4s1c\L4C^TpILMr1ZM#ZMGS'e/[,l=8(&5oY@\da><E/R5_i\nCB_bCQdE2)=3f3tTMaDMP2@a;&TkMVm45Rb[g#O,+oMm`%4:^[ukS^"bj,hi=!G?gFp:Y8<HY(Pi*_`Ai9<9Rg\G-OlF(dmtk7UkT'Si<7"qNn?>O#DC-kcn1N/$p*6$.-D^O;SeXua"oK\G^%EeZ6A'&CYI&m*K5g+p;pHSO/i3N4T&.Z^rKMH?P26\ZHNE.1bO"r0H*/25=cP"2h:P](jH"B^j=l)nL\M-*:,GT6qRa?dA*;RA;u9Fi+4n@GCB#ae#Vrg6DtF_C&FFGArel?I,"[/_]?bgtBrMf)1O[SH/tTUn.#Om!KG6Anm%%RLJT#]t4#@F!P[`s$6SB!\!bVK#eOeT!+?@FH:O[&\rKe5gai<=9r%).Lr\rn)8@C?-\)GOL>ahekFp')4`?RB$Adk713]Q-<B"TI3H<VMO,jiHNlr9W[27hW90\Z'lV8<LQq?R;#:(Ds8[]X_r_o*^m?.)J&jTr_aa.K+&DipPp7#$MQ'557Qm6(f^CF[-99DJ[HMNi6i3R>.1b=c1otsL0"l<=[hX3:Wm`mDI[\8G:#lP[@K*i!fhQc`Lq+(2Usf)$rig"qgp?Y0Rm^(X>D6MBnL>VZp5K'06g3HBn83IIXM0]j7)H%ds#`p-f3T0D[/k1lb>2,8?nH!4u[Pl0:4MNdMN,K>;Q[5)`8m6"L1)tbas#ZG%m.\Xa#10(90Zf^?I>UZW:0)SQ9kYTscGr>"]ZE$.ob($ku5c_Zc%L!3[8JNVf(kf+:,hQC+91jl4(Y#D$I7+?&V*lOq.f6'/h%5'<_)c!i?%fB^BbHm2U7&=&[ebo/`*qq<517tgJn[tDi)^p>IK5!(TfFp-h^YsAdRchD8aZYSD<3?SSK#)d0^Ws2R3IVR^6\ilJ"kV1-D(bH!DYfS@LBZ9ljeXCV885qP51L5gBKJZ3k%6(\JZ>&p";Tl6_.!B6I\i(c>kE4BERX2k^JHGSReiVXGG0ia3qAreH=cf\u,E,a66!31*K=(op%1,Xtf/lOdrZ9?)XjQV"Bq1Hud@_49Of3&%#W,h0)V"/iVVIoYQPIEta?;=M/e@kK^MI:Kl\Zj<nTr9Z!/5g$]=!tHQDM*Zo-CBR*^h#PEX<N5$SQteYY8Snjq=eNJS]F]BuNt4dub)c*:sl%*$e%=!h'qG]Y3=d^-^4%?4Pcg7W:3&]@MaNWn85cC$F)'#hDB'J;u4k0;aa>;BO?Zl9W+DCp(N7IG47\;\H3P)+nMc$;d'QNNb=MH>I?9L.*+u:-,SFW2$DC!Ok#q2#~>endstream
+endobj
+50 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2122
+>>
+stream
+Gatm<gMZ%0&:Ml+b[Xk%[CZ5*<-TE2%<e4KD(k`Z9=2r5&lk*P2h0^P;KckaHNCtdYS1;sB81KQbV5_-^PVh=)kp+IqKS?'P1!r48KR!#q*N9L9b^C#H'V9kfWUg>FIHf17V[G%imgV$:baIKM'o)Ym=)U&MQqS`U?V1,1ms?`WI;UbOlBNQ7QRW$X2t>gO(jJA2\#_-[sGR!T@;fCe$iPe59J_EqWVnha*b:jc#ULkjl?<Wj)V])LW@Y[p%U=[rhRdlegNYsn(X:F@Fr`_+0IUA(Of*K_J(/D*n*udk?T[#qSHi<;%AYm$,4k[?6oR&Vhr(pqqourq^&A1G@-Yoc,8#jQ!`ELM^9s(>:r+CC&W@8a/k3bMtNje1sT\^,!)BaN\(ZCh.%t>9Ko>.MP@>)e?lrHOuu;_@r*%>9(8D1^O1&kS^>T3NhbhL@AacoHEPBmCDhQg)lCOWAfn"UF(/<oXW-,cMn@)qDL'?n/Q\1Vl1f`4nm<LSn6s+s\Q,rYi;@YfT!g%kVT8_pm21tkVW5Vj``b,&:@a+>(Vu0>mmY3pAM7N=N0*G1QYZV6TTd<rSOGb<OE'72hI+;taegj:dpG8iL0"k>QG"dDL^Yp#&QQ-d`7g+DGLgjnf+H9nRW`q5Pa"X9_b>=m?H+)KZg:C#'QTd)aNO$X/J[t]+6:g$aNi_=ma\"1>^*L(h#;faOGQG?/_WATi%&NmC*BRn6c*etGUJ_6GZEegYc-"ocprr3\NZ,">\p=88lX;4MnS.i_&T8Z5\f/]`Wl4;75d!>S@56QL5FX[-ZQ1&DR7u0)aFTR\./j0nKBQ^;S4jZCD9+*MHTAKY1FcTnbh2YiSq8eg\71j\P&-MG?[`gad'j0qu+h2l'9BD,,@15@rFA&XZ5-/%f.ErC/h,BI7HXo+;ma-SQ(?dRY`Ai7MU2tegPSNWd<,`:q'D5MtCA/ZQC6[:_>7l5aWSJeP&1<YcLT*_R@<l8^hg7<!3Apc5bcmEdmo_128;ZeMDL7.*SA_JF=c,"Y?CU'3Z$NmdLpDJ[?#\ds.;.;+]se*nFYJ]jF'6-U,h1WBE0G=P&[c4RntUD6+/A#'r(c7mgrc<t]UMLpsEg]n%C)Y`9^K:NauF,uC:.#s!(L)\R9Wo>09d8<K82BR<o^T0_UR&CJXul%s+G*(I<<9J1sRes4AS+KBQu1AMVP[B<1UhS2-c[BE9\L(qM;n<W+Y$K5n9ia]sS-GAZ'<.`Y./5mmop>oG'eis)h.Kc%d<<\O++a"MUCs10XBQ!YVK^6lkA21L!XlV_jqqd?u_"S38[:jIs(pJ\?P[u)^Ar`[4*44D@'AkA<55e4N2"-f@eqM)0#LZH-L/Fq[lYD9Ib_E@j4EB`tg/84'GN\C%Bgg_4O>&tIS36M-L;&OnlUD5;+(0AN)io_c$QiTe6f[Dm>[\WI+PMuQMf\Hd@C5.=jSLB<[H5hIp3r6,>HUYSd?Z;HbE,&P(#Eu$>9WdZen>IZV=!/a(bs_WeC$MV'9)R"kk-[NL=Lu//)J8P=n\:cVqFQB:0I<+Y#HC"@3E='),MGq&\73T4%pG-1OrB<2Hs=Z7J\:G2a@3Cj]7]D@u/TMkk2u:.[c8ET8X&fAJ$7C!To#ZBQ"U=]ZR9UA]'D^kj3(:jg.sD#NKCJc;/TnF=gKhkckZ*NS%9'AsIQWPcZ,qR<TI"r98<L:=qZ;q6*JH+oeC\+q4:N9Eq%nd_]5.(0[ThB)@,0P[ii>g(MN_P\ju\3#2cld57>a9D:]r$O6%qeogfBB(`]cE)!G1fQ$!aiAUPrM!ft:<?5d\ii,Q&.VMJdjil=_PgAt)[t:>MZXMoZ2%=G*nRj*QRSA7>eL6X/E#bdc*Cto@$?llB[/b@,Fg^0$O9;k%HdOT6Ig^d+6%KQe\?8`=]fcPK5mWq'P&m3!3j,tJq>Rs<$$p/<.%?C)\%HbYC_+oi?A)&$OP?*1VgFKG's2gX%JO"<%^qPCg=(g_FL1u%N,<?W1q!KB,5TN/kMAO"Fp/^-Ch4d5cLN#JBbW(iK*!,)pdBHi':D)[fj:<JhYPbD6_JtsH>jmtHaJo*fu'd*<XX$@SG'VW^.7UY3IkXe-<feHJ1^rs3[j:BakdP'C?al!.#2Gf~>endstream
+endobj
+xref
+0 51
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000555 00000 n 
+0000000791 00000 n 
+0000001029 00000 n 
+0000001267 00000 n 
+0000001494 00000 n 
+0000001720 00000 n 
+0000001933 00000 n 
+0000002122 00000 n 
+0000002380 00000 n 
+0000002606 00000 n 
+0000002838 00000 n 
+0000003063 00000 n 
+0000003289 00000 n 
+0000003519 00000 n 
+0000003746 00000 n 
+0000003952 00000 n 
+0000004209 00000 n 
+0000004451 00000 n 
+0000004695 00000 n 
+0000004943 00000 n 
+0000005185 00000 n 
+0000005427 00000 n 
+0000005660 00000 n 
+0000005893 00000 n 
+0000006124 00000 n 
+0000006360 00000 n 
+0000006590 00000 n 
+0000006821 00000 n 
+0000007056 00000 n 
+0000007295 00000 n 
+0000007528 00000 n 
+0000007762 00000 n 
+0000007999 00000 n 
+0000008228 00000 n 
+0000008466 00000 n 
+0000008699 00000 n 
+0000008930 00000 n 
+0000009167 00000 n 
+0000009406 00000 n 
+0000009643 00000 n 
+0000010018 00000 n 
+0000010088 00000 n 
+0000010368 00000 n 
+0000010443 00000 n 
+0000012426 00000 n 
+0000014412 00000 n 
+trailer
+<<
+/ID 
+[<afc1a41416f92645a73856e275dd56b0><afc1a41416f92645a73856e275dd56b0>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 46 0 R
+/Root 45 0 R
+/Size 51
+>>
+startxref
+16626
+%%EOF
