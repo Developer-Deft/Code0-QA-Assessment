@@ -2,27 +2,28 @@
 
 **Archana Kumari · Software Test Engineer Intern · Frigga Cloud · 18 December 2026**
 
-[Read the report](Code0-Report.pdf) · [Download the Excel workbook](Code0-QA.xlsx) · [Browse screenshots](Evidence/) · [Inspect the tested Flask revision](https://github.com/pallets/flask/tree/49943b5a94413a530761350f04e896f76e8d620e)
+[Read the report](Code0-Report.pdf) · [Download the workbook](Code0-QA.xlsx) · [Browse screenshots](Evidence/) · [Tested Flask revision](https://github.com/pallets/flask/tree/49943b5a94413a530761350f04e896f76e8d620e)
 
 ## Results
 
-| Area | Passed | Failed |
-|---|---:|---:|
-| Setup and workspace | 5 | 0 |
-| Repository structure | 5 | 2 |
-| Dependencies and follow-up | 1 | 3 |
-| Cross-file investigation | 3 | 1 |
-| Function lookup and repeatability | 2 | 0 |
-| Missing file handling | 1 | 0 |
-| Git Tree and recovery | 1 | 1 |
-| **Total** | **18** | **7** |
+Of 33 cases, 30 were completed. Six accuracy checks failed on generated claims. Two Git Tree checks failed on observed display behavior. These eight failed checks are not eight confirmed product defects.
 
-The workbook contains 25 scored checks and no blocked cases. Six failures concern inaccurate claims in AI responses. [TC-18](TC-18.md) documents a stale Git Tree file count after a shallow checkout gained history. It needs another independent reproduction. No issue is classified as a confirmed repeatable defect.
+| Area | Passed | Failed | Blocked |
+|---|---:|---:|---:|
+| Setup and workspace | 5 | 0 | 0 |
+| Repository structure | 5 | 2 | 0 |
+| Dependencies and follow-up | 1 | 3 | 0 |
+| Cross-file investigation | 3 | 1 | 0 |
+| Function lookup and repeatability | 2 | 0 | 0 |
+| Missing file handling | 1 | 0 | 0 |
+| Git Tree and recovery | 1 | 2 | 1 |
+| Chat controls and history | 4 | 0 | 2 |
+| **Total** | **22** | **8** | **3** |
 
 ## Review guide
 
-1. Start with the PDF for environment details, the refresh investigation and five Code0 examples.
-2. Use the workbook's Coverage, Cases, Triage and Evidence tabs. Match screenshot IDs to the Evidence folder. The workbook is the complete test log.
-3. Open the supplemental notes for TC-14 through TC-25 for detailed comparisons. TC-19 through TC-25 independently verify saved Code0 answers against the pinned source. Multiple checks can share a prompt.
+1. The PDF covers setup, two Git Tree investigations and five usage examples. [TC-18](TC-18.md) compares stale totals with a clean Git control. [TC-33](TC-33.md) examines misleading repository detection during a Git configuration failure. Both require another UI reproduction.
+2. The workbook contains every case, coverage counts, triage decisions and a screenshot index. TC-19 through TC-25 compare saved answers with pinned source. TC-26 through TC-29 use earlier workflow observations. Several checks share a conversation.
+3. Live no-match search, whitespace submission and offline recovery remain blocked. The existing session demonstrated provider access. First sign-in and clean installation were outside the captured run.
 
-The assessment covers Code0 2.3.2 in VS Code 1.148.0 on Windows x64. Flask served as the test repository. The existing session allowed provider access testing. Fresh sign-in and a clean installation were outside the captured run.
+The test target was Code0 2.3.2 in VS Code 1.148.0 on Windows x64. Flask provided the reference source.
