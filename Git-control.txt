@@ -1,0 +1,20 @@
+TC-33 | Sanitized Git control summary
+
+The CodeZero and VS Code Git output channels both identified a missing
+Git configuration value. The CodeZero channel recorded repeated failures
+of git remote for the checkout. Local paths, timestamps, raw editor logs,
+account information and environment contents are excluded.
+
+Reference repository: https://github.com/pallets/flask
+Checked-out revision: 49943b5a94413a530761350f04e896f76e8d620e
+Inside working tree: true
+Branch: main tracking origin/main, clean
+Reachable history: 49943b5, bfc8f98, d04a0c1, f2ef7a5, d086db8
+
+Isolated Git-only control using a synthetic configuration key
+1. Clean child process: git remote returned origin, exit 0.
+2. One key without a corresponding value: exit 128, missing config value.
+3. Clean child process: git remote returned origin, exit 0.
+
+The synthetic control reproduced a Git command failure only.
+The editor's misleading empty state was observed once.
